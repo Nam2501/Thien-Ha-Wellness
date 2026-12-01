@@ -1,11 +1,27 @@
 {
   "items": {
-    "minh-hoa-cham-soc-da.jpg": {
-      "alt": "Khách thư giãn với khăn quấn tóc sau chăm sóc da",
+    "minh-hoa-canh-hoa-ngam-chan.jpg": {
+      "alt": "Chậu nước ấm phủ cánh hoa đỏ để ngâm chân",
       "title": "",
       "caption": "",
-      "w": 960,
-      "h": 600,
+      "w": 1024,
+      "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-chau-dong-hoa-sen.jpg": {
+      "alt": "Chậu đồng với hoa và nước ấm cho liệu trình chân",
+      "title": "",
+      "caption": "",
+      "w": 1536,
+      "h": 960,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-chau-hoa-tha.jpg": {
+      "alt": "Chậu đồng thả hoa tươi trên mặt nước",
+      "title": "",
+      "caption": "",
+      "w": 1536,
+      "h": 960,
       "uploaded": "2026-12-01"
     },
     "minh-hoa-da-nong-hoa-lan-hong.jpg": {
@@ -24,28 +40,36 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-giuong-tri-lieu.jpg": {
-      "alt": "Giường trị liệu với hoa trang trí, nhìn ra cây xanh",
+    "minh-hoa-gung-cu.jpg": {
+      "alt": "Củ gừng đặt trên tấm gỗ",
       "title": "",
       "caption": "",
       "w": 1024,
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-goi-dau-salon.jpg": {
-      "alt": "Kỹ thuật viên gội đầu cho khách tại bồn gội",
+    "minh-hoa-gung-tuoi.jpg": {
+      "alt": "Gừng tươi mới đào, vị ấm dùng trong liệu trình thải độc",
+      "title": "",
+      "caption": "",
+      "w": 1024,
+      "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-hoa-cuc-kho.jpg": {
+      "alt": "Nụ hoa cúc khô pha trà thư giãn",
+      "title": "",
+      "caption": "",
+      "w": 1100,
+      "h": 688,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-hoa-sen-hong.jpg": {
+      "alt": "Hoa sen hồng giữa lá sen xanh",
       "title": "",
       "caption": "",
       "w": 1600,
       "h": 1000,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-khan-nen-spa-2.jpg": {
-      "alt": "Khăn cuộn và nến thơm chuẩn bị cho liệu trình",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
       "uploaded": "2026-12-01"
     },
     "minh-hoa-khan-nen-spa.jpg": {
@@ -56,32 +80,8 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-massage-body.jpg": {
-      "alt": "Massage body thư giãn vùng vai lưng",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-massage-da-nong.jpg": {
-      "alt": "Massage lưng kết hợp đá nóng",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-massage-lung.jpg": {
-      "alt": "Massage chuyên sâu vùng lưng",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-massage-vai-gay.jpg": {
-      "alt": "Massage cổ vai gáy giải tỏa căng cứng",
+    "minh-hoa-la-tre.jpg": {
+      "alt": "Lá tre xanh trong nắng sớm",
       "title": "",
       "caption": "",
       "w": 1024,
@@ -96,16 +96,40 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-ngam-chan.jpg": {
-      "alt": "Ngâm chân nước ấm trước khi massage chân",
+    "minh-hoa-phong-spa.jpg": {
+      "alt": "Phòng trị liệu rộng, nhìn ra cửa kính",
       "title": "",
       "caption": "",
       "w": 1024,
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-phong-spa.jpg": {
-      "alt": "Phòng trị liệu rộng, nhìn ra cửa kính",
+    "minh-hoa-sa-chanh.jpg": {
+      "alt": "Lá sả tươi xanh dùng trong nước gội thảo mộc",
+      "title": "",
+      "caption": "",
+      "w": 1024,
+      "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-sen-doc.jpg": {
+      "alt": "Hoa sen hồng nở giữa đầm sen",
+      "title": "",
+      "caption": "",
+      "w": 900,
+      "h": 1200,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-sen-no.jpg": {
+      "alt": "Bông sen hồng nở trên nền lá sen sẫm",
+      "title": "",
+      "caption": "",
+      "w": 922,
+      "h": 576,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-thao-moc-phoi.jpg": {
+      "alt": "Thảo mộc tươi chuẩn bị nấu nước gội dưỡng sinh",
       "title": "",
       "caption": "",
       "w": 1024,
@@ -120,14 +144,6 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-tinh-chat-da.jpg": {
-      "alt": "Chăm sóc da mặt với tinh chất dưỡng",
-      "title": "",
-      "caption": "",
-      "w": 960,
-      "h": 600,
-      "uploaded": "2026-12-01"
-    },
     "minh-hoa-tra-thao-moc.jpg": {
       "alt": "Tách trà thảo mộc ấm bên hoa cúc",
       "title": "",
@@ -136,12 +152,12 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-ve-chung-toi.jpg": {
-      "alt": "Giường trị liệu với hoa trang trí trong phòng spa nhiều cây xanh",
+    "minh-hoa-tre-vang.jpg": {
+      "alt": "Rặng tre vàng trong ánh hoàng hôn dịu",
       "title": "",
       "caption": "",
-      "w": 600,
-      "h": 800,
+      "w": 1024,
+      "h": 640,
       "uploaded": "2026-12-01"
     },
     "test.jpg": {
