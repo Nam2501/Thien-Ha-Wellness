@@ -1,75 +1,67 @@
 {
   "items": {
-    "minh-hoa-canh-hoa-ngam-chan.jpg": {
-      "alt": "Chậu nước ấm phủ cánh hoa đỏ để ngâm chân",
+    "minh-hoa-bai-vai-gay.jpg": {
+      "alt": "Massage cổ vai gáy cho người ngồi máy tính nhiều",
       "title": "",
       "caption": "",
       "w": 1024,
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-chau-dong-hoa-sen.jpg": {
-      "alt": "Chậu đồng với hoa và nước ấm cho liệu trình chân",
+    "minh-hoa-co-vai-gay-chuyen-sau.jpg": {
+      "alt": "Massage chuyên sâu vùng cổ vai và lưng trên",
       "title": "",
       "caption": "",
-      "w": 1536,
-      "h": 960,
+      "w": 922,
+      "h": 576,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-chau-hoa-tha.jpg": {
-      "alt": "Chậu đồng thả hoa tươi trên mặt nước",
+    "minh-hoa-co-vai-gay.jpg": {
+      "alt": "Massage cổ vai gáy giải tỏa căng cứng",
       "title": "",
       "caption": "",
-      "w": 1536,
-      "h": 960,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-da-nong-hoa-lan-hong.jpg": {
-      "alt": "Đá nóng xếp chồng bên hoa lan hồng",
+    "minh-hoa-goi-bai-doc.jpg": {
+      "alt": "Massage đầu chuyên sâu giúp thư thái, nhẹ đầu",
       "title": "",
       "caption": "",
-      "w": 1024,
-      "h": 640,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-da-nong-hoa-lan.jpg": {
-      "alt": "Đá nóng, tre xanh và hoa lan trắng",
+    "minh-hoa-goi-dau-duong-sinh.jpg": {
+      "alt": "Bấm huyệt thái dương trong liệu trình gội đầu dưỡng sinh",
       "title": "",
       "caption": "",
-      "w": 1024,
-      "h": 640,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-gung-cu.jpg": {
-      "alt": "Củ gừng đặt trên tấm gỗ",
+    "minh-hoa-goi-dau-thu-gian.jpg": {
+      "alt": "Kỹ thuật viên massage da đầu nhẹ nhàng cho khách",
       "title": "",
       "caption": "",
-      "w": 1024,
-      "h": 640,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-gung-tuoi.jpg": {
-      "alt": "Gừng tươi mới đào, vị ấm dùng trong liệu trình thải độc",
+    "minh-hoa-goi-tam-an.jpg": {
+      "alt": "Khách thư giãn nhắm mắt khi được massage đầu",
       "title": "",
       "caption": "",
-      "w": 1024,
-      "h": 640,
+      "w": 1000,
+      "h": 625,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-hoa-cuc-kho.jpg": {
-      "alt": "Nụ hoa cúc khô pha trà thư giãn",
+    "minh-hoa-goi-thien-ha.jpg": {
+      "alt": "Liệu trình gội và massage đầu đặc trưng",
       "title": "",
       "caption": "",
-      "w": 1100,
-      "h": 688,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-hoa-sen-hong.jpg": {
-      "alt": "Hoa sen hồng giữa lá sen xanh",
-      "title": "",
-      "caption": "",
-      "w": 1600,
-      "h": 1000,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
     "minh-hoa-khan-nen-spa.jpg": {
@@ -80,32 +72,64 @@
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-la-tre.jpg": {
-      "alt": "Lá tre xanh trong nắng sớm",
+    "minh-hoa-khu-goi-dau.jpg": {
+      "alt": "Khách thư giãn trong phòng trị liệu có nến",
+      "title": "",
+      "caption": "",
+      "w": 960,
+      "h": 600,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-massage-body-thu-gian.jpg": {
+      "alt": "Massage body thư giãn vùng vai lưng",
+      "title": "",
+      "caption": "",
+      "w": 960,
+      "h": 600,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-massage-chan.jpg": {
+      "alt": "Kỹ thuật viên massage bàn chân thư giãn",
       "title": "",
       "caption": "",
       "w": 1024,
       "h": 640,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-nen-khan-cam.jpg": {
-      "alt": "Nến thơm, khăn và đá cuội trong không gian spa",
+    "minh-hoa-massage-da-nong.jpg": {
+      "alt": "Massage lưng kết hợp đá nóng",
       "title": "",
       "caption": "",
       "w": 1024,
       "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-massage-than.jpg": {
+      "alt": "Massage vùng lưng dưới, thắt lưng",
+      "title": "",
+      "caption": "",
+      "w": 1024,
+      "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-ngam-chan-da-nong.jpg": {
+      "alt": "Ngâm chân nước ấm trước khi massage chân đá nóng",
+      "title": "",
+      "caption": "",
+      "w": 1024,
+      "h": 640,
+      "uploaded": "2026-12-01"
+    },
+    "minh-hoa-ngoc-thach.jpg": {
+      "alt": "Khách thư giãn với khăn quấn tóc sau liệu trình chăm sóc mặt",
+      "title": "",
+      "caption": "",
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
     "minh-hoa-phong-spa.jpg": {
       "alt": "Phòng trị liệu rộng, nhìn ra cửa kính",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-sa-chanh.jpg": {
-      "alt": "Lá sả tươi xanh dùng trong nước gội thảo mộc",
       "title": "",
       "caption": "",
       "w": 1024,
@@ -120,24 +144,16 @@
       "h": 1200,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-sen-no.jpg": {
-      "alt": "Bông sen hồng nở trên nền lá sen sẫm",
+    "minh-hoa-thai-doc-tai.jpg": {
+      "alt": "Kỹ thuật viên chăm sóc vùng tai và thái dương cho khách",
       "title": "",
       "caption": "",
-      "w": 922,
-      "h": 576,
+      "w": 960,
+      "h": 600,
       "uploaded": "2026-12-01"
     },
-    "minh-hoa-thao-moc-phoi.jpg": {
-      "alt": "Thảo mộc tươi chuẩn bị nấu nước gội dưỡng sinh",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-thao-moc.jpg": {
-      "alt": "Thảo mộc khô và ấm trà dùng trong liệu trình dưỡng sinh",
+    "minh-hoa-than-kinh-toa.jpg": {
+      "alt": "Massage chuyên sâu giảm căng cơ lưng",
       "title": "",
       "caption": "",
       "w": 1024,
@@ -146,14 +162,6 @@
     },
     "minh-hoa-tra-thao-moc.jpg": {
       "alt": "Tách trà thảo mộc ấm bên hoa cúc",
-      "title": "",
-      "caption": "",
-      "w": 1024,
-      "h": 640,
-      "uploaded": "2026-12-01"
-    },
-    "minh-hoa-tre-vang.jpg": {
-      "alt": "Rặng tre vàng trong ánh hoàng hôn dịu",
       "title": "",
       "caption": "",
       "w": 1024,
