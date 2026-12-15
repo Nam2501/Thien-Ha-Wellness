@@ -264,6 +264,22 @@ collections:
                   { name: image, label: "Ảnh chia sẻ", widget: thimage, required: false } ] }
               - { name: pricing, label: "Trang bảng giá (/bang-gia/)", widget: object, collapsed: true, fields: *pagefields }
               - { name: blog, label: "Trang danh sách bài viết", widget: object, collapsed: true, fields: *pagefields }
+      - name: redirects
+        label: "Chuyển hướng URL (301)"
+        file: data/redirects.json
+        fields:
+          - name: items
+            label: "Danh sách chuyển hướng"
+            label_singular: "chuyển hướng"
+            widget: list
+            summary: "{{fields.from}} → {{fields.to}} ({{fields.code}})"
+            hint: "Dùng khi đổi đường dẫn liệu trình/bài viết hoặc xóa trang: khách và Google vào link cũ sẽ tự sang link mới, giữ thứ hạng. Bấm \"Thêm chuyển hướng\", điền xong bấm Xuất bản; ~1–2 phút sau có hiệu lực. Dòng nhập sai sẽ tự bị bỏ qua (xem /data/redirects-report.json)."
+            fields:
+              - { name: from, label: "Link cũ", widget: string, hint: "Đường dẫn bắt đầu bằng /, vd /lieu-trinh/ten-cu/ (dán cả link đầy đủ https://... của web cũng được). Dấu * ở cuối = mọi link bắt đầu bằng phần trước đó, vd /tin-tuc/*. KHÔNG nhập link của trang đang còn trên web." }
+              - { name: to, label: "Link mới", widget: string, hint: "Trang muốn chuyển tới, vd /lieu-trinh/ten-moi/ hoặc link web khác https://... Dùng :splat để giữ phần đuôi khi link cũ có *, vd /bai-viet/:splat" }
+              - { name: code, label: "Kiểu chuyển hướng", widget: select, default: "301", options: [{ label: "301 – Vĩnh viễn (dùng hầu hết trường hợp, giữ thứ hạng Google)", value: "301" }, { label: "302 – Tạm thời (trang cũ sẽ quay lại)", value: "302" }] }
+              - { name: on, label: "Bật", widget: boolean, default: true }
+              - { name: note, label: "Ghi chú (không bắt buộc)", widget: string, required: false, hint: "vd: đổi tên liệu trình 15/12/2026" }
 
   # ---------------- NỘI DUNG ----------------
   - name: content

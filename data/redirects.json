@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "from": "/lieu-trinh/massage-co-vai-gay/", "to": "/lieu-trinh/massage-co-vai-gay-chuyen-sau/", "code": "301", "on": true, "note": "Liệu trình cũ trước khi đổi bảng giá" },
+    { "from": "/lieu-trinh/massage-lung-chuyen-sau/", "to": "/lieu-trinh/massage-than-chuyen-sau/", "code": "301", "on": true, "note": "Liệu trình cũ trước khi đổi bảng giá" },
+    { "from": "/lieu-trinh/massage-tinh-dau-toan-than/", "to": "/lieu-trinh/massage-body-thu-gian/", "code": "301", "on": true, "note": "Liệu trình cũ trước khi đổi bảng giá" },
+    { "from": "/lieu-trinh/cham-soc-da-mat-thuan-tu-nhien/", "to": "/bang-gia/", "code": "301", "on": true, "note": "Liệu trình cũ trước khi đổi bảng giá" },
+    { "from": "/lieu-trinh/dong-chay-thien-ha/", "to": "/bang-gia/", "code": "301", "on": true, "note": "Liệu trình cũ trước khi đổi bảng giá" }
+  ]
+}

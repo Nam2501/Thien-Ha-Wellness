@@ -258,8 +258,8 @@ fs.rmSync(DIST, { recursive: true, force: true });
 for (const d of COPY) if (fs.existsSync(path.join(ROOT, d))) fs.cpSync(path.join(ROOT, d), path.join(DIST, d), { recursive: true });
 // File gộp các bài viết cho giao diện (main.js) và Bảng điều khiển SEO
 fs.writeFileSync(path.join(DIST, "data", "posts.json"), JSON.stringify({ items: POSTS }, null, 2));
-// Cloudflare Pages: header (noindex /admin) và chuyển hướng 301 phải nằm trong dist
-for (const f of ["_headers", "_redirects"]) if (fs.existsSync(path.join(ROOT, f))) fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
+// Cloudflare Pages: header (noindex /admin) phải nằm trong dist. Chuyển hướng: tạo từ data/redirects.json ở cuối file.
+for (const f of ["_headers"]) if (fs.existsSync(path.join(ROOT, f))) fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
 
 write("index.html", home);
 const urls = [{ u: "/", noindex: homeMeta.noindex }];
@@ -303,6 +303,58 @@ POSTS.forEach(p => { write(path.join("bai-viet", p.slug, "index.html"), postPage
 const sm = urls.filter(x => !x.noindex && !SEO.noindexAll).map(x => `  <url><loc>${esc(full(x.u))}</loc>${x.lastmod ? `<lastmod>${x.lastmod}</lastmod>` : ""}</url>`);
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm.join("\n")}\n</urlset>\n`);
 write("robots.txt", `User-agent: *\n${SEO.noindexAll ? "Disallow: /\n" : "Allow: /\nDisallow: /admin/\n"}${SITE_URL ? `\nSitemap: ${full("/sitemap.xml")}\n` : ""}`);
+
+/* ---------- Chuyển hướng URL (admin → SEO toàn website → Chuyển hướng URL) → dist/_redirects ---------- */
+const { lines: redirectLines, skipped: redirectSkipped } = userRedirectLines(urls.map(x => x.u));
+write("_redirects", ["# Tu tao khi build - sua tai /admin > SEO toan website > Chuyen huong URL", ...redirectLines.static, ...redirectLines.splat].join("\n") + "\n");
+write(path.join("data", "redirects-report.json"), JSON.stringify({ skipped: redirectSkipped }, null, 2));   // dòng bị bỏ qua + lý do
+if (redirectLines.count) console.log(`✔ Chuyển hướng: ${redirectLines.count} dòng từ admin`);
+redirectSkipped.forEach(s => console.warn(`⚠ Bỏ qua chuyển hướng "${s.from}" → "${s.to}": ${s.why}`));
+
+function userRedirectLines(pageUrls) {
+  const host = (() => { try { return new URL(SITE_URL).host; } catch { return ""; } })();
+  const toPath = v => {   // link đầy đủ của chính web → đường dẫn; bỏ khoảng trắng 2 đầu
+    v = String(v || "").trim();
+    try { const u = new URL(v); if (u.host === host) return u.pathname + u.search + u.hash; } catch {}
+    return v;
+  };
+  const withSlash = p => p.endsWith("/") || p.includes("*") || /\.[a-z0-9]{2,5}$/i.test(p) ? p : p + "/";
+  const pages = new Set(pageUrls.map(withSlash));
+  const isPage = p => pages.has(withSlash(p)) || fs.existsSync(path.join(DIST, withSlash(p), "index.html"));
+  const list = (read("redirects").items || []).filter(r => r && r.on !== false && (r.from || r.to));
+  const skipped = [], rules = [];
+  for (const r of list) {
+    const from = toPath(r.from), to = toPath(r.to), code = String(r.code) === "302" ? "302" : "301";
+    const bad = why => skipped.push({ from: r.from || "", to: r.to || "", why });
+    if (!from.startsWith("/") || /\s/.test(from)) { bad("Link cũ phải bắt đầu bằng / và không có khoảng trắng"); continue; }
+    if (!(to.startsWith("/") || /^https?:\/\//i.test(to)) || /\s/.test(to)) { bad("Link mới phải bắt đầu bằng / hoặc https://"); continue; }
+    if (from === "/") { bad("Không được chuyển hướng trang chủ"); continue; }
+    if (/^\/(admin|api)(\/|$)/.test(from)) { bad("Không được chuyển hướng /admin hoặc /api"); continue; }
+    if ((from.match(/\*/g) || []).length > 1) { bad("Chỉ được dùng 1 dấu *"); continue; }
+    if (withSlash(from) === withSlash(to.split(/[?#]/)[0])) { bad("Link cũ và link mới giống nhau"); continue; }
+    if (!from.includes("*") && isPage(from)) { bad("Link cũ đang là 1 trang có thật trên web — chuyển hướng sẽ làm mất trang này. Đổi đường dẫn/xóa trang đó trước"); continue; }
+    if (rules.some(x => withSlash(x.from) === withSlash(from))) { bad("Link cũ bị nhập trùng (chỉ dòng đầu tiên có hiệu lực)"); continue; }
+    rules.push({ from, to, code });
+  }
+  // Chặn vòng lặp: A → B → … → A
+  const next = new Map(rules.filter(x => !x.from.includes("*") && x.to.startsWith("/")).map(x => [withSlash(x.from), withSlash(x.to.split(/[?#]/)[0])]));
+  const loops = new Set();
+  for (const start of next.keys()) {
+    let cur = next.get(start), n = 0;
+    while (cur && n++ < 20) { if (cur === start) { loops.add(start); break; } cur = next.get(cur); }
+  }
+  const ok = rules.filter(x => { if (!loops.has(withSlash(x.from))) return true; skipped.push({ from: x.from, to: x.to, why: "Tạo vòng lặp chuyển hướng (A → B → … → A)" }); return false; });
+  // Mỗi link cũ ghi cả dạng có và không có dấu / cuối, để link nào Google đang giữ cũng chuyển được
+  const lines = { static: [], splat: [], count: ok.length };
+  for (const x of ok) {
+    if (x.from.includes("*") || x.from.includes(":")) { lines.splat.push(`${x.from}  ${x.to}  ${x.code}`); continue; }
+    const a = withSlash(x.from), b = a.endsWith("/") && a.length > 1 ? a.slice(0, -1) : a;
+    lines.static.push(`${a}  ${x.to}  ${x.code}`);
+    if (b !== a) lines.static.push(`${b}  ${x.to}  ${x.code}`);
+  }
+  if (lines.static.length > 1900) console.warn(`⚠ ${lines.static.length} dòng chuyển hướng — gần giới hạn 2.000 dòng của Cloudflare`);
+  return { lines, skipped };
+}
 
 /* ---------- Báo cáo ---------- */
 const res = Check.analyzeSite({ seo: ctx, services: SERVICES, posts: POSTS });
